@@ -1,0 +1,16 @@
+/* Правильный импорт Tailwind v4 */
+@import "tailwindcss";
+
+@keyframes slide-loop {
+    0% {
+        transform: translateX(200%);
+    }
+    100% {
+        transform: translateX(-200%);
+    }
+}
+
+body {
+    /* Подключаем шрифт через кастомное свойство Next.js */
+    font-family: var(--font-changa-one), sans-serif;
+}
